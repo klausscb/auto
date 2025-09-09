@@ -1,0 +1,6 @@
+lib/
+├── models/
+│   └── fahrt.dart          ← Berechnungslogik (Klasse Fahrt)
+├── pages/
+│   └── abrechnung_page.dart ← UI-Seite zur Anzeige der Abrechnung
+├── main.dart               ← Einstiegspunkt deiner App
